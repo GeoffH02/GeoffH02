@@ -13,7 +13,7 @@ des outils métier et des projets autour de l'automatisation.
   <img src="https://img.shields.io/badge/LinkedIn-Geoffrey%20Hallier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:geoffrey02@orange.fr">
-  <img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/geoffrey02%40orange.fr-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <br /><br />
@@ -105,20 +105,3 @@ incluant une navigation 3D vers Lille.
 
 ---
 
-<div align="center">
-
-### 📫 Me contacter
-
-<a href="mailto:geoffrey02@orange.fr">
-  <img src="https://img.shields.io/badge/geoffrey02%40orange.fr-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>
-
-<a href="https://www.linkedin.com/in/geoffrey-hallier-8ab971231/">
-  <img src="https://img.shields.io/badge/Geoffrey%20Hallier-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br /><br />
-
-<i>“Build useful things, learn constantly, improve every day.”</i>
-
-</div>
