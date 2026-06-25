@@ -1,17 +1,124 @@
-<h1 align="center">Hi, I'm Geoffrey😎</h1>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=geoffh02&label=Profile%20views&color=0e75b6&style=flat" alt="geoffh02" /> </p>
+# Hey, moi c'est Geoffrey 👋
 
-- 🌱 I’m currently learning **at Epitech in MSC-PRO**
+### Développeur Full-Stack · React · Node.js · TypeScript
 
-- 📫 How to reach me **geoffrey02@orange.fr**
+Étudiant à **Epitech Lille** en MSC-PRO, je développe des applications web modernes,
+des outils métier et des projets autour de l'automatisation.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://www.linkedin.com/in/geoffrey-hallier-8ab971231/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="https://www.linkedin.com/in/geoffrey-hallier-8ab971231/" height="30" width="40" /></a>
-</p>
+<br />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://canvasjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/Hardik0307/Hardik0307/master/assets/canvasjs-charts.svg" alt="canvasjs" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://grafana.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-icon.svg" alt="grafana" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://jasmine.github.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jasmine/jasmine-icon.svg" alt="jasmine" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://mariadb.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" alt="mariadb" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.php.net" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="php" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://sass-lang.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer"></a> </p>
+<a href="https://www.linkedin.com/in/geoffrey-hallier-8ab971231/">
+  <img src="https://img.shields.io/badge/LinkedIn-Geoffrey%20Hallier-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="mailto:geoffrey02@orange.fr">
+  <img src="https://img.shields.io/badge/Email-Me%20contacter-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=geoffh02&show_icons=true&locale=en&layout=compact" alt="geoffh02" /></p>
+<br /><br />
+
+<img src="https://komarev.com/ghpvc/?username=geoffh02&label=Profile%20views&color=58a6ff&style=flat" alt="Profile views" />
+
+</div>
+
+---
+
+## 👨‍💻 À propos de moi
+
+- 🎓 Étudiant à **Epitech Lille**
+- 💼 Développeur Full-Stack, avec une forte appétence pour le front-end
+- ⚛️ Je travaille principalement avec **React, TypeScript, Node.js et MongoDB**
+- 🚀 J'aime créer des outils utiles, des interfaces propres et des expériences interactives
+- 🎮 Je développe aussi des projets autour de **TF2**, de l'automatisation et du trading
+
+---
+
+## 🛠️ Stack principale
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,mongodb,mysql,postgres,docker,git,github,linux,nginx,figma&perline=7" />
+
+</div>
+
+<br />
+
+### Technologies que j'utilise aussi
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs,vite,tailwind,graphql,redis,php,bash,postman,webpack,sass,bootstrap&perline=6" />
+
+</div>
+
+---
+
+## 🚀 Projets mis en avant
+
+### 🤖 TF2 Trading Helper
+
+Application web et bot permettant de gérer des listings, analyser des prix,
+suivre des échanges et automatiser certaines tâches liées à l'économie de TF2.
+
+**Stack :** React · Node.js · Express · MongoDB · WebSocket · Steam API
+
+> Gestion de listings, suivi de prix, alertes, historique de trades et outils d'administration.
+
+---
+
+### 🏆 Kobi Sport — Challenges d'entreprise
+
+Participation au développement de fonctionnalités pour une application de sport
+et de bien-être en entreprise.
+
+**Stack :** React · TypeScript · GraphQL · Next.js · Jest · Playwright
+
+> Création de challenges, gamification, objectifs communautaires, trophées et gestion d'utilisateurs.
+
+---
+
+### 🌍 Portfolio interactif Lille
+
+Portfolio expérimental avec une animation inspirée de GTA,
+incluant une navigation 3D vers Lille.
+
+**Stack :** React · Vite · CesiumJS · CSS
+
+> Animation de caméra, interface immersive, loader personnalisé et design inspiré de GTA V.
+
+---
+
+## 📊 Statistiques GitHub
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=geoffh02&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs?username=geoffh02&layout=compact&theme=github_dark&hide_border=true" />
+
+<br /><br />
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=geoffh02&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+<div align="center">
+
+### 📫 Me contacter
+
+<a href="mailto:geoffrey02@orange.fr">
+  <img src="https://img.shields.io/badge/geoffrey02%40orange.fr-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+
+<a href="https://www.linkedin.com/in/geoffrey-hallier-8ab971231/">
+  <img src="https://img.shields.io/badge/Geoffrey%20Hallier-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<br /><br />
+
+<i>“Build useful things, learn constantly, improve every day.”</i>
+
+</div>
