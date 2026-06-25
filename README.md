@@ -32,13 +32,19 @@
 ## 🛠️ Stack principale
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,ts,js,nodejs,express,mongodb,mysql,docker,git,github,linux,nginx,figma&perline=7" />
+  <img src="https://skillicons.dev/icons?i=react,vue,ts,js,nodejs,nestjs,express,mongodb,mysql,docker,git,github,linux,nginx,figma&perline=8" />
 </p>
 
 ### Technologies que j'utilise aussi
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,vite,tailwind,graphql,redis,php,bash,postman,webpack,sass,bootstrap&perline=6" />
+  <img src="https://skillicons.dev/icons?i=nextjs,vite,tailwind,graphql,redis,php,bash,postman,webpack,sass,bootstrap,jquery&perline=7" />
+</p>
+
+### Outils et bibliothèques
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=materialui,figma,postman,jest,git,github&perline=6" />
 </p>
 
 ---
@@ -156,18 +162,6 @@ Le bot surveille en temps réel les événements liés aux listings sur Backpack
 - Création d’interfaces d’administration.
 - Gestion de données temps réel et historiques.
 - Déploiement et gestion d’un serveur Linux.
-
----
-
-## 🌍 Autres projets
-
-### Portfolio interactif Lille
-
-Portfolio expérimental avec une animation inspirée de GTA, incluant une navigation 3D vers Lille.
-
-**Stack :** React · Vite · CesiumJS · CSS
-
-> Animation de caméra, interface immersive, loader personnalisé et design inspiré de GTA V.
 
 ---
 
