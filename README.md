@@ -67,16 +67,22 @@ suivre des échanges et automatiser certaines tâches liées à l'économie de T
 
 ---
 
-### 🏆 Kobi Sport — Challenges d'entreprise
+### 🎯 Steam Bot
 
-Participation au développement de fonctionnalités pour une application de sport
-et de bien-être en entreprise.
+Bot automatisé dédié à la détection et à l’analyse d’opportunités de trading sur Steam et TF2.
 
-**Stack :** React · TypeScript · GraphQL · Next.js · Jest · Playwright
+**Stack :** Node.js · Express · MongoDB · WebSocket · Steam API · Backpack.tf API
 
-> Création de challenges, gamification, objectifs communautaires, trophées et gestion d'utilisateurs.
+> Surveillance en temps réel des listings, comparaison automatique des prix, détection de marges potentielles, gestion d’inventaire et automatisation sécurisée des échanges Steam.
 
----
+**Fonctionnalités principales :**
+- 📡 Écoute des événements Backpack.tf en temps réel via WebSocket
+- 💰 Comparaison des prix entre plusieurs sources et calcul de rentabilité
+- 🔎 Détection automatique de listings intéressants
+- 🤖 Gestion automatisée des offres Steam
+- 📦 Suivi de l’inventaire et des objets du bot
+- 🛡️ Système de sécurité pour limiter les échanges risqués
+- 📊 Interface d’administration pour suivre les trades, listings et profits
 
 ### 🌍 Portfolio interactif Lille
 
